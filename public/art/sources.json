@@ -1,0 +1,6 @@
+{
+  "mona-lisa": "https://raw.githubusercontent.com/TMElyralab/MuseV/main/data/images/Mona_Lisa.jpg",
+  "pearl-earring": "https://raw.githubusercontent.com/brycedrennan/imaginAIry/master/docs/assets/girl_with_a_pearl_earring.jpg",
+  "sunflowers": "https://raw.githubusercontent.com/jiupinjia/stylized-neural-painting/main/test_images/sunflowers.jpg",
+  "great-wave": "https://raw.githubusercontent.com/lengstrom/fast-style-transfer/master/examples/style/wave.jpg"
+}

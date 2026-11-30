@@ -1,0 +1,36 @@
+{
+  "name": "rough-masterpiece",
+  "version": "1.0.2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "test": "node --test tests/*.test.js",
+    "test:browser": "node scripts/browser-smoke.mjs",
+    "desktop": "electron .",
+    "package:win": "npm run build && node node_modules/electron/install.js && electron-builder --win portable --x64",
+    "test:desktop": "node scripts/desktop-smoke.mjs",
+    "test:portable": "node scripts/portable-smoke.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sharp": "^0.35.5",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0",
+    "playwright": "^1.65.1",
+    "vite": "^6.0.5"
+  },
+  "description": "A multiplayer pixel painting game with a bundled Windows desktop client",
+  "author": "Rough Masterpiece",
+  "main": "desktop/main.mjs"
+}

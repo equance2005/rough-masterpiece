@@ -1,0 +1,26 @@
+appId: com.roughmasterpiece.game
+productName: Rough Masterpiece
+directories:
+  output: release/v${version}
+files:
+  - dist/**/*
+  - server/**/*
+  - shared/**/*
+  - public/art/targets.json
+  - desktop/**/*
+  - package.json
+asar: true
+asarUnpack:
+  - node_modules/sharp/**/*
+  - node_modules/@img/**/*
+npmRebuild: false
+electronDist: node_modules/electron/dist
+win:
+  target:
+    - target: portable
+      arch: x64
+  icon: desktop/icon.ico
+  signAndEditExecutable: false
+portable:
+  artifactName: RoughMasterpiece-${version}-x64.exe
+  requestExecutionLevel: user

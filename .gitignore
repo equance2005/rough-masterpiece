@@ -1,0 +1,13 @@
+node_modules/
+dist/
+release/
+release-new/
+test-results/
+data/
+.env
+.env.*
+!.env.example
+*.log
+.workbuddy/
+.wbapp_*.genie
+.deploy-tmp/
